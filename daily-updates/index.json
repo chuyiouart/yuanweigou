@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T15:17:06+08:00",
-  "content_through": "2026-11-29",
+  "updated_at": "2026-11-30T09:31:42+08:00",
+  "content_through": "2026-11-30",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-11-30",
+      "kind": "art-briefing",
+      "title": "2026-11-30 视觉艺术每日早报",
+      "summary": "今天的主线是“谁在决定未来的观看方式”：从胡尔·阿尔·卡西米掌舵 2028 威尼斯双年展、布鲁塞尔把工业遗产改造成超大型公共艺术综合体，到艺术家因生成式 AI 的训练与仿冒风险重新考虑社交平台，策展权、空间权与数据权正在同时被重写。",
+      "url": "daily-updates/2026-11-30-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-11-29",
       "kind": "art-briefing",
