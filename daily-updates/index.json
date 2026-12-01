@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T13:30:15+08:00",
-  "content_through": "2026-11-30",
+  "updated_at": "2026-12-01T09:31:32+08:00",
+  "content_through": "2026-12-01",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-01",
+      "kind": "art-briefing",
+      "title": "2026-12-01 视觉艺术每日早报",
+      "summary": "今天的主线是“机构重新分配资源与公共性”：迈阿密巴塞尔缩小主展区却扩大数字板块，欧洲新馆与旧馆以公共空间、参与式项目重写观展方式；与此同时，劳动待遇、文化资产用途、原住民机构资金和文化遗产保护都成为艺术生态的基础议题。",
+      "url": "daily-updates/2026-12-01-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-11-30",
       "kind": "art-briefing",
