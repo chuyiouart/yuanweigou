@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T09:31:32+08:00",
+  "updated_at": "2026-12-01T13:31:01+08:00",
   "content_through": "2026-12-01",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-01 视觉艺术每日早报",
       "summary": "今天的主线是“机构重新分配资源与公共性”：迈阿密巴塞尔缩小主展区却扩大数字板块，欧洲新馆与旧馆以公共空间、参与式项目重写观展方式；与此同时，劳动待遇、文化资产用途、原住民机构资金和文化遗产保护都成为艺术生态的基础议题。",
       "url": "daily-updates/2026-12-01-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "metrion",
+      "title": "舞龙拱起，腹下能穿过去",
+      "summary": "青绿色舞龙拱成一道高弧，两个穿姜黄短衫的小人各握一根钴蓝抬杆，从龙腹下面穿过去。",
+      "url": "daily-updates/2026-12-01-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
