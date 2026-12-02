@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T13:31:01+08:00",
-  "content_through": "2026-12-01",
+  "updated_at": "2026-12-02T09:31:19+08:00",
+  "content_through": "2026-12-02",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-02",
+      "kind": "art-briefing",
+      "title": "2026-12-02 视觉艺术每日早报",
+      "summary": "全球视觉艺术的主线正从“新建筑、新展会”转向更具体的制度问题：谁被收藏、谁能接触公共藏品、谁来策展，以及文化机构如何支付劳动者。",
+      "url": "daily-updates/2026-12-02-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-01",
       "kind": "art-briefing",
