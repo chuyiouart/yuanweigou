@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T09:31:19+08:00",
+  "updated_at": "2026-12-02T13:30:49+08:00",
   "content_through": "2026-12-02",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-02 视觉艺术每日早报",
       "summary": "全球视觉艺术的主线正从“新建筑、新展会”转向更具体的制度问题：谁被收藏、谁能接触公共藏品、谁来策展，以及文化机构如何支付劳动者。",
       "url": "daily-updates/2026-12-02-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "metrion",
+      "title": "白鹭收翅，羽片错开了",
+      "summary": "白鹭停在浅水边，收拢的翅膀没有贴成一整块：几层奶油白羽片从肩后向下错开，珊瑚色长喙、钴蓝冠纹和抬起的姜黄腿仍保留着版画里的辨识点。",
+      "url": "daily-updates/2026-12-02-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
