@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T13:30:49+08:00",
-  "content_through": "2026-12-02",
+  "updated_at": "2026-12-03T09:31:04+08:00",
+  "content_through": "2026-12-03",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-03",
+      "kind": "art-briefing",
+      "title": "2026-12-03 视觉艺术每日早报",
+      "summary": "过去 24—72 小时的主线，是文化机构同时处理“遗产归属”与“未来基础设施”：巴黎圣母院以当代彩窗介入历史建筑，西班牙中世纪壁画返乡、涉疑似盗掘的中国青铜器撤拍；与此同时，首尔、孟菲斯、萨尔瓦多与东京都在重新定义美术馆、展会及城市公共空间。",
+      "url": "daily-updates/2026-12-03-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-02",
       "kind": "art-briefing",
