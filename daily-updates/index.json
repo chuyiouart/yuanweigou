@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T13:30:33+08:00",
-  "content_through": "2026-12-03",
+  "updated_at": "2026-12-04T09:32:57+08:00",
+  "content_through": "2026-12-04",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-04",
+      "kind": "art-briefing",
+      "title": "2026-12-04 视觉艺术每日早报",
+      "summary": "全球视觉艺术今天出现两条并行主线：一边是博物馆、双年展与艺博会继续扩张机构影响力，另一边是艺术家和社区更直接地追问谁能进入、谁能留下、谁有权书写历史。",
+      "url": "daily-updates/2026-12-04-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-03",
       "kind": "art-briefing",
