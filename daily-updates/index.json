@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T15:08:51+08:00",
-  "content_through": "2026-12-05",
+  "updated_at": "2026-12-06T09:32:13+08:00",
+  "content_through": "2026-12-06",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-06",
+      "kind": "art-briefing",
+      "title": "2026-12-06 视觉艺术每日早报",
+      "summary": "迈阿密艺术周把“数字艺术如何被观看、交易与问责”推到前台；与此同时，从孟菲斯新馆、达喀尔双年展到亚洲幻想文化与拉美女性艺术史，机构正用建筑、跨媒介叙事和更广泛的代表性重新组织公共文化。",
+      "url": "daily-updates/2026-12-06-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-05",
       "kind": "art-briefing",
