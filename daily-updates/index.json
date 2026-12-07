@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T13:31:03+08:00",
-  "content_through": "2026-12-06",
+  "updated_at": "2026-12-07T09:31:11+08:00",
+  "content_through": "2026-12-07",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-07",
+      "kind": "art-briefing",
+      "title": "2026-12-07 视觉艺术每日早报",
+      "summary": "迈阿密艺术周以强劲成交收尾，但机构伦理、文化财产返还与艺术金融平台整合同时提醒人们：视觉艺术的价值从来不只发生在展台。",
+      "url": "daily-updates/2026-12-07-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-06",
       "kind": "art-briefing",
