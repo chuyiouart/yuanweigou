@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T13:30:38+08:00",
-  "content_through": "2026-12-08",
+  "updated_at": "2026-12-09T09:30:58+08:00",
+  "content_through": "2026-12-09",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-09",
+      "kind": "art-briefing",
+      "title": "2026-12-09 视觉艺术每日早报",
+      "summary": "今天的主线是“重写中心”：阿布扎比的新全球现代艺术叙事、尤卡坦与特内里费的地方型双年展、拉美女性艺术与全球南方影像史，都在把被边缘化的地区、媒介与知识重新放到制度中心；与此同时，馆长辞职、展览免责声明与画廊资产调整提醒我们，文化机构的叙事权始终与治理、资金和风险分配相连。",
+      "url": "daily-updates/2026-12-09-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-08",
       "kind": "art-briefing",
