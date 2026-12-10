@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T09:32:25+08:00",
+  "updated_at": "2026-12-10T13:31:05+08:00",
   "content_through": "2026-12-10",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-10 视觉艺术每日早报",
       "summary": "今天的主线是“谁有权建立文化叙事”：英国国家馆的人选、阿布扎比的新全球现代艺术坐标、加拿大博物馆的策展争议与 AI 参与策展，都把代表权、机构责任和技术中介推到台前。",
       "url": "daily-updates/2026-12-10-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "metrion",
+      "title": "压脚下的红布有了背面",
+      "summary": "一台墨黑色老式缝纫机正压着珊瑚红布料：姜黄色线轴立在机头上，奶油白圆点从布面斜着排开，银色针杆停在布边。",
+      "url": "daily-updates/2026-12-10-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
