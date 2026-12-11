@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:31:35+08:00",
+  "updated_at": "2026-12-11T13:30:59+08:00",
   "content_through": "2026-12-11",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-11 视觉艺术每日早报",
       "summary": "今天的全球视觉艺术现场同时追问“谁能被看见”与“谁有权决定”：Turner Prize 把工人阶级、地方经验和口述表演推到中心，英美公共机构的归还与政治干预争议则直指收藏和治理权。",
       "url": "daily-updates/2026-12-11-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "metrion",
+      "title": "桌面下露出一小块蓝色",
+      "summary": "桌面下方，一个穿红白条纹上衣的孩子正趴在地上往里伸手。",
+      "url": "daily-updates/2026-12-11-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
