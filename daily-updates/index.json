@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:38:44+08:00",
+  "updated_at": "2026-12-12T13:30:54+08:00",
   "content_through": "2026-12-12",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-12 视觉艺术每日早报",
       "summary": "今天最清晰的主线是“文化基础设施扩张”与“治理责任”同步升温：阿布扎比迎来历时二十年的古根海姆新馆，印度双年展与多座美术馆推出跨地域叙事；与此同时，机构管理、市场回暖、AI 使用披露与本地创作者代表性，正成为判断艺术生态是否健康的新尺度。",
       "url": "daily-updates/2026-12-12-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "metrion",
+      "title": "风把伞骨翻到了外面",
+      "summary": "一阵风把珊瑚红雨伞整个掀翻。",
+      "url": "daily-updates/2026-12-12-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
