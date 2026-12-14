@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T13:30:45+08:00",
-  "content_through": "2026-12-13",
+  "updated_at": "2026-12-14T09:31:17+08:00",
+  "content_through": "2026-12-14",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-14",
+      "kind": "art-briefing",
+      "title": "2026-12-14 视觉艺术每日早报",
+      "summary": "今天的主线是文化机构同时重写“谁能进入艺术史”与“观众如何进入作品”：阿布扎比古根海姆以跨地域叙事开馆，首尔把 NASA 档案转化为沉浸式 AI 展览，欧美博物馆则从藏品返还、展陈更新和赞助伦理三个方向回应公共责任。",
+      "url": "daily-updates/2026-12-14-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-13",
       "kind": "art-briefing",
