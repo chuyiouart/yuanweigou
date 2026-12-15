@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-Hans"><head>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e8eae7"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="东胜美术馆">
+<title>东胜美术馆 · 三十周年布展</title>
+<link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="mobile.css"><link rel="modulepreload" href="./three.js">
+</head><body>
+<div id="splash"><img width="62" height="62" src="icon.svg"><b>东胜美术馆</b><div id="progress">正在载入三维展厅…</div></div>
+<header><div id="identity"><img width="43" height="43" src="icon.svg"><div><h1>东胜美术馆</h1><small>三十周年布展　·　1∶75</small></div></div>
+<div id="actions"><a href="#" id="printMap" target="_blank" rel="noopener">45.5 cm 放样图</a><button id="reset" aria-label="复位视角"></button><button id="toggle"></button></div></header>
+<nav id="modes"><button class="on">立体</button><button>展位图</button><button>漫游</button><button>顶件图</button><button>拆件</button><button>画芯</button><button>逐步装配</button><button>铜雕</button></nav>
+<aside id="layers"><button>主厅天顶</button><button>其余吊顶</button><button>入口弧顶</button><button>画框与画</button><button>雕塑底座</button><button>青铜雕塑</button><button>参观动线</button><button>编号</button><button>全馆</button></aside>
+<div id="tools"><button title="缩小">−</button><button title="复位">↺</button><button title="放大">＋</button></div>
+<div id="places" hidden></div>
+<div id="pad" hidden><i></i><button data-k="w">前</button><i></i><button data-k="a">左</button><button data-k="s">后</button><button data-k="d">右</button></div>
+<aside id="split" hidden><button>落顶</button><button>提顶</button><button>分离零件</button><button>隐藏顶件</button><button>弧顶近看</button><button>格顶近看</button><button>实体敞顶</button><button>主要打印</button><button>次要打印</button></aside><footer id="hint"></footer><div id="map"><img alt="图纸"></div>
+<section id="manual" hidden>
+ <div class="row"><strong id="piece"></strong><span id="count"></span></div>
+ <div id="instruction"></div>
+ <div class="row buttons"><button id="back">上一步</button><input id="range" aria-label="拼装进度" type="range" min="0" max="127" value="1"><button id="forward">下一步</button><button id="auto">播放</button></div>
+ <div id="chapters" class="row"><button data-s="1">墙体</button><button data-s="55">门楣</button><button data-s="58">挂画</button><button data-s="106">底座</button><button data-s="116">铜雕</button><button data-s="126">弧顶</button><button data-s="127">格顶预演</button><button id="focus">看全馆</button></div>
+</section>
+<section id="artPanel" hidden><div id="workname"></div><div id="sizeinfo"></div><div id="collection" class="row"></div></section>
+<div id="alert" hidden></div>
+
+<div id="secondary" hidden></div>
+<div id="tips">单指旋转　·　双指缩放或平移</div>
+<script type="module">
+import('./gallery.js').catch(e=>{
+const el=document.getElementById('progress')
+if(e.message==='link'){el.textContent='请用完整的展厅链接打开，或重新扫描展厅二维码。';return}
+console.error(e)
+el.innerHTML='展厅加载失败，请检查网络后重试。<br><button style="margin:auto" onclick="location.reload()">重新载入</button>'
+if(window.fallback){let link=document.createElement('a');link.href=window.fallback;link.textContent='查看全馆图';el.append(link)}
+})
+</script></body></html>
+
+
+<!--The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+-->
