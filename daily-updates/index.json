@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:26:33+08:00",
-  "content_through": "2026-12-16",
+  "updated_at": "2026-12-17T09:31:33+08:00",
+  "content_through": "2026-12-17",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-17",
+      "kind": "art-briefing",
+      "title": "2026-12-17 视觉艺术每日早报",
+      "summary": "过去 24—72 小时的主线，是文化机构的公共责任正在被重新量化：光州双年展的命名争议延伸到问责与跨境交流，土耳其以司法、考古和展示串起文物返还，M+ 则用观众结构、教育覆盖和成本回收率检验五年运营。",
+      "url": "daily-updates/2026-12-17-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-16",
       "kind": "art-briefing",
