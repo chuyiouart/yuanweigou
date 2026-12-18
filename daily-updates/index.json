@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:30:56+08:00",
-  "content_through": "2026-12-17",
+  "updated_at": "2026-12-18T09:31:37+08:00",
+  "content_through": "2026-12-18",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-18",
+      "kind": "art-briefing",
+      "title": "2026-12-18 视觉艺术每日早报",
+      "summary": "博物馆正在同时扩张艺术的媒介边界与公共责任：漫画进入大型机构展览体系，历史建筑成为双年展场域，返还文物被重新组织为可见的制度叙事。",
+      "url": "daily-updates/2026-12-18-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-17",
       "kind": "art-briefing",
