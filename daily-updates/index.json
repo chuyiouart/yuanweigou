@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:31:37+08:00",
+  "updated_at": "2026-12-18T13:30:44+08:00",
   "content_through": "2026-12-18",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-18 视觉艺术每日早报",
       "summary": "博物馆正在同时扩张艺术的媒介边界与公共责任：漫画进入大型机构展览体系，历史建筑成为双年展场域，返还文物被重新组织为可见的制度叙事。",
       "url": "daily-updates/2026-12-18-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "metrion",
+      "title": "小木马踩上弯弯的底座",
+      "summary": "一匹肉桂橙小木马立在弯木底座上，奶油黄短鬃沿脖颈竖起，钴蓝鞍垫压在背上。",
+      "url": "daily-updates/2026-12-18-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
