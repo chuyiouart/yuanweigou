@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:30:30+08:00",
-  "content_through": "2026-12-19",
+  "updated_at": "2026-12-20T09:30:59+08:00",
+  "content_through": "2026-12-20",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-20",
+      "kind": "art-briefing",
+      "title": "2026-12-20 视觉艺术每日早报",
+      "summary": "过去 72 小时的主线，是大型文化机构同时承受扩张、财政与治理压力：古根海姆阿布扎比分馆开幕数日后，纽约馆裁减 14% 员工；布鲁塞尔 KANAL 以公共空间吸引近十万人，却面临预算大幅收缩。",
+      "url": "daily-updates/2026-12-20-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-19",
       "kind": "art-briefing",
