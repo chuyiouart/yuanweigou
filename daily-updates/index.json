@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T09:31:35+08:00",
+  "updated_at": "2026-12-21T13:30:59+08:00",
   "content_through": "2026-12-21",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-21 视觉艺术每日早报",
       "summary": "大型文化机构同时面对扩张、财政与公共责任的压力：纽约古根海姆裁员、布鲁塞尔 KANAL 以公共空间吸引新观众，拉美震后修复则暴露文化遗产应急体系的缺口。",
       "url": "daily-updates/2026-12-21-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "metrion",
+      "title": "低墙两边是速写本和吉他",
+      "summary": "两个同学背靠背坐在一段低墙上。",
+      "url": "daily-updates/2026-12-21-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
