@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T09:31:30+08:00",
+  "updated_at": "2026-12-22T13:30:46+08:00",
   "content_through": "2026-12-22",
   "scope": {
     "included": [
@@ -18,6 +18,14 @@
       "title": "2026-12-22 视觉艺术每日早报",
       "summary": "今天的主线是“机构风险、跨地域流通与技术史校准”：从鸟类闯入展厅、地震损毁文化遗产到制裁调查，艺术机构面对的风险已延伸至环境、基础设施与金融合规；与此同时，漫画原稿、早期计算机艺术和跨馆藏展览正在修正单一的现代艺术叙事。",
       "url": "daily-updates/2026-12-22-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "metrion",
+      "title": "机械蜥蜴的长尾穿过墙洞",
+      "summary": "蓝绿色机械蜥蜴趴在一段灰白断墙上，珊瑚红三角背棘沿着身体排开，姜黄色工具包扣在腰侧。",
+      "url": "daily-updates/2026-12-22-metrion-daily-construction.html",
       "source_status": "delivered_verified"
     },
     {
