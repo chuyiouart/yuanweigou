@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T13:31:05+08:00",
+  "updated_at": "2026-12-25T23:45:27+08:00",
   "content_through": "2026-12-25",
   "scope": {
     "included": [
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-25",
+      "kind": "art-briefing",
+      "title": "2026-12-25 视觉艺术每日早报",
+      "summary": "今天的主线是“艺术机构如何把抽象立场变成可检验的空间、档案与资源分配”：从移民服务机构的建筑修缮、殖民影像的重新陈列，到博物馆的日常史叙事与艺术家驻留资助，评价标准都落到了谁能使用、谁被记录、资金怎样分配。",
+      "url": "daily-updates/2026-12-25-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-25",
       "kind": "metrion",
