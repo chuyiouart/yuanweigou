@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:45:27+08:00",
-  "content_through": "2026-12-25",
+  "updated_at": "2026-12-26T09:31:46+08:00",
+  "content_through": "2026-12-26",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-26",
+      "kind": "art-briefing",
+      "title": "2026-12-26 视觉艺术每日早报",
+      "summary": "圣诞假期压低了即时新闻量，但过去 72 小时仍呈现出一条清晰主线：艺术机构正从收藏与展陈单位转向文化基础设施，在战时文物转移、移民服务、艺术家工作空间和生态治理中承担更直接的公共责任。",
+      "url": "daily-updates/2026-12-26-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-25",
       "kind": "art-briefing",
