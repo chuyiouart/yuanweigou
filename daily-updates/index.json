@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:30:24+08:00",
-  "content_through": "2026-12-27",
+  "updated_at": "2026-12-28T09:31:57+08:00",
+  "content_through": "2026-12-28",
   "scope": {
     "included": [
       "metrion",
@@ -12,6 +12,14 @@
     ]
   },
   "entries": [
+    {
+      "date": "2026-12-28",
+      "kind": "art-briefing",
+      "title": "2026-12-28 视觉艺术每日早报",
+      "summary": "过去 72 小时恰逢欧美年末假期，新增报道数量偏少，但几条主线十分明确：气候与战争正在迫使文化遗产保护转向应急机制，艺术机构则把展览资源更直接地投入公共服务、殖民史重述与生态治理。",
+      "url": "daily-updates/2026-12-28-visual-art-morning-briefing.html",
+      "source_status": "delivered_verified"
+    },
     {
       "date": "2026-12-27",
       "kind": "art-briefing",
